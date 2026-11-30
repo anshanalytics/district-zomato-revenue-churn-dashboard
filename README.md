@@ -60,7 +60,7 @@ Based on the synthetic dataset (2023–2025):
 - **Category Revenue:** horizontal bar chart comparing the 5 categories.
 - **Customers & Churn by Age Group:** customer count with churn % overlay.
 - **Monthly Churn Trend:** line chart built with a custom churn-date logic in DAX.
-- **Top Cities:** top 10 cities by revenue.
+- **Top Cities:** top 5 cities by revenue.
 - **Custom design:** two-colour theme (Red `#E23744` and Charcoal `#1F2937`) on a clean white background.
 - **Data model:** star-style model with a Date table and an inactive relationship used through `USERELATIONSHIP` for churn.
 
