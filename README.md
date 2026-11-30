@@ -111,9 +111,6 @@ Based on the synthetic dataset (2023–2025):
 
 ## Author
 
-**Your Name**
-BTech (Computer Science and Information Technology), SR Group of Institutions, Jhansi
+**Ansh Sharma**
 
-- GitHub: [anshanalytics](https://github.com/anshanalytics)
-- LinkedIn: add your LinkedIn link here
-- Email: add your email here
+**Skills:** Data Analytics | Power BI | SQL | Excel | Python
